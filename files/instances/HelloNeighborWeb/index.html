@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neighbor Escape</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ui">
+    <div class="brand">Neighbor Escape</div>
+    <div class="objectives">
+      <p><strong>Objectifs</strong></p>
+      <ul>
+        <li>Récupère les 3 notes secrètes.</li>
+        <li>Trouve la clé dorée.</li>
+        <li>Atteins la porte principale sans te faire attraper.</li>
+      </ul>
+    </div>
+    <div class="controls">
+      <p><strong>Contrôles</strong></p>
+      <p>Déplacement: Z Q S D • Sprint: Maj • Action: E • Pause/Infos: ?</p>
+    </div>
+    <div class="status">
+      <div id="intel-status">Intel: 0/3</div>
+      <div id="key-status">Clé: ❌</div>
+      <div id="state-status">Etat: Caché</div>
+    </div>
+    <button id="reset-btn">Recommencer</button>
+  </div>
+  <canvas id="game" width="960" height="640"></canvas>
+  <div id="overlay" class="hidden">
+    <div class="panel">
+      <h2>Instructions</h2>
+      <p>Tu infiltreras la maison de ton voisin. Ses routines de patrouille sont prévisibles, mais le moindre bruit ou son regard déclenche une course-poursuite. Utilise la sprint avec parcimonie, fouille les coffres (E) et pars avec les documents et la clé.</p>
+      <p>Le cône rouge représente son champ de vision. Les zones sombres te protègent tant qu'il ne te touche pas. Si tu es repéré, cours jusqu'à casser sa ligne de vue pour le semer.</p>
+      <button id="close-overlay">Fermer</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
