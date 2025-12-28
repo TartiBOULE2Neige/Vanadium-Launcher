@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vanadium Neighbor</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="game-canvas"></canvas>
+  <div id="menu" class="panel">
+    <div class="panel-content">
+      <h1>Vanadium Neighbor</h1>
+      <p>Jeu d'infiltration en WebGL (Babylon.js)</p>
+      <div class="menu-buttons">
+        <button id="btn-play">Jouer</button>
+        <button id="btn-continue">Continuer</button>
+        <button id="btn-options">Options</button>
+        <button id="btn-quit">Quitter</button>
+      </div>
+      <div id="menu-tip">Lancez avec Live Server pour activer l'entrée clavier/souris.</div>
+    </div>
+  </div>
+
+  <div id="hud" class="hidden">
+    <div id="crosshair"></div>
+    <div id="prompt"></div>
+    <div id="hotbar"></div>
+    <div id="objective"></div>
+    <div class="bar" id="stamina-bar"><div class="fill"></div><span>Endurance</span></div>
+    <div class="bar" id="noise-bar"><div class="fill"></div><span>Bruit</span></div>
+    <div class="bar" id="suspicion-bar"><div class="fill"></div><span>Suspicion</span></div>
+  </div>
+
+  <div id="pause" class="panel hidden">
+    <div class="panel-content">
+      <h2>Pause</h2>
+      <button id="btn-resume">Reprendre</button>
+      <button id="btn-options-pause">Options</button>
+      <button id="btn-save">Sauvegarder</button>
+      <button id="btn-back-menu">Menu principal</button>
+    </div>
+  </div>
+
+  <div id="options" class="panel hidden">
+    <div class="panel-content">
+      <h2>Options</h2>
+      <label>Sensibilité <input id="opt-sensi" type="range" min="0.1" max="2" step="0.05" value="0.6" /></label>
+      <label>Volume <input id="opt-volume" type="range" min="0" max="1" step="0.05" value="0.7" /></label>
+      <label>FOV <input id="opt-fov" type="range" min="55" max="100" step="1" value="75" /></label>
+      <label>Qualité <select id="opt-quality"><option value="1">Haute</option><option value="1.5">Moyenne</option><option value="2">Basse</option></select></label>
+      <div class="options-actions"><button id="btn-options-apply">Appliquer</button><button id="btn-options-close">Fermer</button></div>
+    </div>
+  </div>
+
+  <div id="screamer" class="hidden">
+    <div class="overlay"></div>
+    <div class="screamer-content">Attrapé !</div>
+  </div>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
